@@ -1,0 +1,1897 @@
+{
+  "query": {
+    "page": 1,
+    "rows": 500,
+    "fulltext": "temporal",
+    "fuzzy": false,
+    "FTSearchMode": "and",
+    "zettelnummer": "",
+    "zettelnummerSearchMode": "starts-with",
+    "areas": [],
+    "ref": "",
+    "zks": []
+  },
+  "total_downloaded": 47,
+  "results": [
+    {
+      "meta": {
+        "ordnungsnummer": "17",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "04523",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_17-1b17-2_V",
+      "pubDate": "2020-09-07",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "17-1b17-2",
+      "transcriptionPreview": "\n\n17,1b17,2\n\t\t\t\t\t2 Grundsätzlich anderer Meinung\n\t\t\t\t\tParsons, S. 45, 763 mit  \n    dem bemerkenswerten Argument, dass das Aktionsschema sich  \n    zwar nicht ohne Bezugnahme auf den Zeitbegriff, wohl aber ohne  \n    Bezugnahme auf den Raumbegriff darstellen lasse. Es wird also  \n    nicht etwa die faktische Räumlichkeit der Aktion bestritten, sondern  \n    nur die Problematisierbarkeit des Raumes im Rahmen einer  \n    Aktionstheorie. Raumfragen müssten danach als (relativ auf das  \n    Aktionssystem) zufällig, konstant zu setzende Daten behandelt  \n    werden.\n\t\t\t\tVgl. S. 45, Anm. 1: \"While the phenomena of action are inherently  \n    temporal, that is, involve processes in time, they are not  \n    in the same sense spatial. That is to say, relations in space  \n    are not as such relevant to systems of action analytically  \n    considered. For the analytical purposes of this theory, acts  \n    are not primarily but only secondarily located in space.  \n    Or to put it somewhat differently, spatial relations \n",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 17,1b17,2",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_01_46_023_V_N_NB_17-1b17-2"
+      },
+      "file": {
+        "filename": "ZK_1_01_46_023_V_N_NB_17-1b17-2.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "1",
+        "dir-batch": "46",
+        "id": "ZK_1_01_46_023_V_N_NB_17-1b17-2"
+      },
+      "shortTitle": "17,1b17,2",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "19",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "06251",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_19-4-2_V",
+      "pubDate": "2021-04-22",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "19-4-2",
+      "transcriptionPreview": "\n\n19,4,2\n\t\t\t\t\t2 Vgl. Selznick, S. 32, der von der \"recalcitrance as a  \n    quality of the tools of social action\" spricht und speciell  \n    über Mensch als Grenze ausführt:  \n    \"In organized action, this ultimate wisdom [der Mensch denkt,  \n    Gott lenkt!] finds a temporal meaning in the recalcitrance  \n    of the tools of action. We are inescapably committed to the  \n    mediation of human structures which are at once  \n    indispensable to our goals and at the same time stand  \n    between them and ourselves. The selection of agents  \n    generates immediately a bifurcation of interest, expressed in new centers of need and power, placing  \n    effective constraints upon the arena of action, and  \n    resulting in tensions which are never completely  \n    resolved. This is part of what it means to say that there  \n    is a 'logic' of action which impels us forward from  \n    one undesired position to another.\"\n",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 19,4,2",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_01_63_051_V_N_NB_19-4-2"
+      },
+      "file": {
+        "filename": "ZK_1_01_63_051_V_N_NB_19-4-2.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "1",
+        "dir-batch": "63",
+        "id": "ZK_1_01_63_051_V_N_NB_19-4-2"
+      },
+      "shortTitle": "19,4,2",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "28",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "01139",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_28-10c7_V",
+      "pubDate": "2020-09-07",
+      "auszug": "02",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "28-10c7",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t28,10c7\n\t\t\t\t\t\n\t\t\t\t\t\tpartakes of cosmic time it is measurable  \n    by our clocks and calendars. Because it coincides  \n    with our inner sense of time in which we experience  \n    our working acts, if – and only if – we are wide-awake, it governs the system of our plans under  \n    which we subsume our projects, such as plans for life,  \n    for work, for leisure. Because it is common to all  \n    of us, the standard time makes an intersubjective  \n    coordination of the different individual plan systems  \n    possible. Thus, to the natural attitude, the civic  \n    or standard time is in the same sense the universal temporal structure of the intersubjective world  \n    of every day life with the natural attitude, in  \n    which the earth is its universal spatial structure  \n    that embraces the spatial environments of each of us.\"\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 28,10c7",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_02_12_039_V_N_NB_28-10c7"
+      },
+      "file": {
+        "filename": "ZK_1_02_12_039_V_N_NB_28-10c7.xml",
+        "dir-auszug": "02",
+        "dir-zettelkasten": "1",
+        "dir-batch": "12",
+        "id": "ZK_1_02_12_039_V_N_NB_28-10c7"
+      },
+      "shortTitle": "28,10c7",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "44",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02297",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_44-1a2_V",
+      "pubDate": "2021-04-19",
+      "auszug": "03",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "44-1a2",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t44,1a2\n\t\t\t\t\tof supervision to make quite sure that exactly  \n    the right thing is done. Almost as important is the  \n    temporal coordination of the many functions. … \" usw.\n\t\t\t\tDahrendorf 1959, S. 18: \"Arbeitsteilung und Koordination bzw.  \n    Kooperation sind zusammengehörige Prozesse.\"\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 44,1a2",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_03_23_097_V_N_NB_44-1a2"
+      },
+      "file": {
+        "filename": "ZK_1_03_23_097_V_N_NB_44-1a2.xml",
+        "dir-auszug": "03",
+        "dir-zettelkasten": "1",
+        "dir-batch": "23",
+        "id": "ZK_1_03_23_097_V_N_NB_44-1a2"
+      },
+      "shortTitle": "44,1a2",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05869",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-2-18a5_V",
+      "pubDate": "2021-04-19",
+      "auszug": "03",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-2-18a5",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,2,18a5\n\t\t\t\t\t(or essential) properties of mass, extension and  \n    inertia. The sole ground of assurance that ultimate  \n    hard and massy particles persist without internal change,  \n    that all changes are merely matters of their external  \n    'separations and associations,' was the existence of  \n    something empty and fixed within which the latter occur.  \n    Without such an intervening medium, interaction with  \n    one another would be equivalent to internal changes in  \n    atoms. Space provided the condition under which changes  \n    would be external and indifferent to ultimate physical  \n    substances. Since, then, changes have nothing to do  \n    directly with the relations of atoms to one another, the  \n    temporal order of changes cannot be connected with  \n    the atoms themselves. There must be some evenly flowing  \n    external change – in reality no change at all – in reference to which they \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,2,18a5",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_03_59_069_V_N_NB_57-2-18a5"
+      },
+      "file": {
+        "filename": "ZK_1_03_59_069_V_N_NB_57-2-18a5.xml",
+        "dir-auszug": "03",
+        "dir-zettelkasten": "1",
+        "dir-batch": "59",
+        "id": "ZK_1_03_59_069_V_N_NB_57-2-18a5"
+      },
+      "shortTitle": "57,2,18a5",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "01991",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b1a10d3c_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b1a10d3c",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b1a10d3c Das Prinzip der Häufigkeit der Wiederholung (so müsste es genau heissen) wird durchkreuzt  \n    und modifiziert durch das Prinzip der Zeitnähe der  \n    Vorerfahrungen. Zeitnahe Vorerfahrungen haben mehr  \n    Gewicht als zeitlich entferntere. Vgl. dazu 57,4e7b1,59bA.  \n    Strukturell genau die gleiche Überschneidung ist bereits  \n    in der Sozialdimension gesehen worden; vgl. 57,4e7b1a10f3.\n\t\t\t\tVgl. auch das häufige Auftauchen von temporal contiguity  \n    bei MacCorquodale; siehe 57,4e7b1a10ld.\n\t\t\t\tEs gibt eine optimale zeitliche Breite für die Herstellung  \n    bedingter Reflexe, die nach Hofstätter, Erwartung, S. 160  \n    als Strategie zur Auffindung von Regelhaftigkeit zu  \n    verstehen ist; vgl. 57,4e7b1a10l2. \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b1a10d3c",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_20_091_V_N_NB_57-4e7b1a10d3c"
+      },
+      "file": {
+        "filename": "ZK_1_04_20_091_V_N_NB_57-4e7b1a10d3c.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "20",
+        "id": "ZK_1_04_20_091_V_N_NB_57-4e7b1a10d3c"
+      },
+      "shortTitle": "57,4e7b1a10d3c",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02317",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b1a10ld_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b1a10ld",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b1a10ld Die Postulate der Expectancy theory  \n    befassen sich mit den Bedingungen der Erwartungsstärke.\n\t\t\t\tVgl. dazu MacCorquodale / Meehl, S. 57f.:  \n    \"The postulates are as follows:\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t1.) Mnemonization: The occurrence of the sequence  \n    S → R → S [S heisst stimulus, R response] (the  \n    adjacent members being in close temporal contiguity) results in an increment in the strength  \n    of an expectancy (S R S). The strength increases  \n    as a decelerated function of the number of  \n    occurrences of the sequence. The growth rate is an  \n    increasing function of the absolute value of the  \n    valence of S. If the termination by S of the  \n    sequence (S → R) is random with respect to \n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b1a10ld",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_24_017_V_N_NB_57-4e7b1a10ld"
+      },
+      "file": {
+        "filename": "ZK_1_04_24_017_V_N_NB_57-4e7b1a10ld.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "24",
+        "id": "ZK_1_04_24_017_V_N_NB_57-4e7b1a10ld"
+      },
+      "shortTitle": "57,4e7b1a10ld",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02323",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b1a10ld3_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b1a10ld3",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b1a10ld3\n\t\t\t\t\t\n\t\t\t\t\t\t 4.) Inference: The occurrence of a  \n    temporal contiguity S S when (S R S) has  \n    nonzero strength, produces an increment in the  \n    strength of a new expectancy (S R S). The induced  \n    strength increases as a decelerated function of the  \n    number of such contiguities. The asymptote is the  \n    strength of (S R S) and the growth rate is an  \n    increasing decelerated function of the absolute  \n    valence of S. The presentation of S without S  \n    weakens such an induced expectancy (S R S).  \n    The decrement is greater if the failure of S  \n    occurs at the termination of the sequence S → R →  \n    S than if it occurs by presentation of S not  \n    following an occurrence of the sequence.\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b1a10ld3",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_24_023_V_N_NB_57-4e7b1a10ld3"
+      },
+      "file": {
+        "filename": "ZK_1_04_24_023_V_N_NB_57-4e7b1a10ld3.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "24",
+        "id": "ZK_1_04_24_023_V_N_NB_57-4e7b1a10ld3"
+      },
+      "shortTitle": "57,4e7b1a10ld3",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02325",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b1a10ld4_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b1a10ld4",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b1a10ld4\n\t\t\t\t\t\n\t\t\t\t\t\t 5.) Generalized Inference: The  \n    occurrence of a temporal contiguity S S produces  \n    an increment in the strength of an expectancy  \n    (S R S) provided that an expectancy (S R S)  \n    was at some strength and the expectandum  \n    [beachte die Unterscheidung expectancy / expectandum]  \n    S' is similar to S. The induced strength increases  \n    as a decelerated function of the number of  \n    such contiguities. The asymptote is a func[S. 58]tion  \n    of the strength of (S R S') and the difference  \n    between S and S'. The growth rate to this  \n    asymptote is an increasing decelerated  \n    function of the absolute valence of S.\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b1a10ld4",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_24_025_V_N_NB_57-4e7b1a10ld4"
+      },
+      "file": {
+        "filename": "ZK_1_04_24_025_V_N_NB_57-4e7b1a10ld4.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "24",
+        "id": "ZK_1_04_24_025_V_N_NB_57-4e7b1a10ld4"
+      },
+      "shortTitle": "57,4e7b1a10ld4",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "03771",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b1e14_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b1e14",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b1e14\n\t\t\t\t\tby which they are determined\" [das ist eine falsche  \n    Übertragung operativistischer Begriffslehren in nichtempirische  \n    Wissenschaft – Logik]. Deshalb bleibt das folgende unklar.\n\t\t\t\tS. 190: \"Identification through operations that rearrange what is  \n    antecedently given is a process of additive discrimination;  \n    it alone is synthetic in the true sense of that word, involving  \n    likeness-and-difference.\n\t\t\t\tObjective idealisms have insisted upon the conjoint  \n    presence of identity and difference in objects of knowledge,  \n    as in the doctrine of the 'concrete universal.' But they have  \n    ignored the phase of temporal reconstruction with its  \n    necessity for overt existential interaction.\"\n\t\t\t\tWie überhaupt kann man auch hier versuchen,  \n    Deweys behaviour-Naturalismus durch Husserl'sche  \n    Lebenswelt zu ersetzen als Bezugsrahmen für die jetzt \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b1e14",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_38_071_V_N_NB_57-4e7b1e14"
+      },
+      "file": {
+        "filename": "ZK_1_04_38_071_V_N_NB_57-4e7b1e14.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "38",
+        "id": "ZK_1_04_38_071_V_N_NB_57-4e7b1e14"
+      },
+      "shortTitle": "57,4e7b1e14",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "04041",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b1e43j_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b1e43j",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b1e43j Die vorstehend entwickelte Lehre von der Entzeitlichung  \n    des Horizontes durch die identische Form kann auch so ausgedrückt  \n    werden: dass (erst) Identifikationen zur Trennung von  \n    Raum und Zeit als je eigener (selbstständig messbarer)  \n    Dimensionen führen. Ohne identische Dinge hätte der  \n    Raum kein vom Zeitlauf unabhängiges Dasein, keine  \n    Objektivität. Vgl. auch 57,4e7b3g54; 57,4e7b3j7.\n\t\t\t\tVgl. dazu Whitehead, S. 121f.: \"It is in this endurance of  \n    pattern that time differentiates itself from space. The  \n    pattern is spatially now; and this temporal determination constitutes its relation to each partial event.  \n    For it is reproduced in this temporal succession of  \n    these spatial parts of its own life. I mean that this  \n    particular rule of temporal order allows the pattern  \n    to be reproduced in each temporal slice of its \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b1e43j",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_41_041_V_N_NB_57-4e7b1e43j"
+      },
+      "file": {
+        "filename": "ZK_1_04_41_041_V_N_NB_57-4e7b1e43j.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "41",
+        "id": "ZK_1_04_41_041_V_N_NB_57-4e7b1e43j"
+      },
+      "shortTitle": "57,4e7b1e43j",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05669",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b3ga1_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b3ga1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b3ga1\n\t\t\t\t\tSorokin, Pitirim A., Merton, Robert K., Social Time: A Methodological and Functional Analysis, Am. Jour. Soc. XLII (1937),  \n    pp. 615-629\n\t\t\t\t\t1  \n    N.v. Bubnoff, Zeitlichkeit und Zeitlosigkeit, Habilschr. Hdlbg. 1911  \n    A.I. Hallowell, Temporal orientation in Western Civilization and in  \n    a Preliterate Society, American Anthropologist 39 (1937), S. 647-70  \n    Catherine Rau, Theories of Time in Ancient Philosophy,  \n    The Philosophical Review 62 (1953) No. 4  \n    Funke, Zur transzendentalen Phänomenologie, 1957, S. 62ff.  \n    Helene Weiss, The Greek Conceptions of Time and Being in the Light of Heidegger's  \n    Philosophy, Philosophy and Phenomenological Research 2, S. 173-187  \n    Lewin, Defining the 'Field at a Given Time', Psychological Review 50, S. 292-310  \n    W. Freund, Modernus und andere Zeitbegriffe im Mittelalter (Neue Münst. Beitr. z. Gesch. 4) 1957  \n    Louise Robinson Heath, The Concept of Time, Chicago 1936  \n    Diemer, Gott und die Zeit bei Aristoteles, Kant-Studien 50 (1958), S. 273-286  \n    \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b3ga1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_57_069_V_N_NB_57-4e7b3ga1"
+      },
+      "file": {
+        "filename": "ZK_1_04_57_069_V_N_NB_57-4e7b3ga1.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "57",
+        "id": "ZK_1_04_57_069_V_N_NB_57-4e7b3ga1"
+      },
+      "shortTitle": "57,4e7b3ga1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05719",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b3g11_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b3g11",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b3g11 Vergangenheit und Zukunft nur im Horizont der  \n    Gegenwart Realität besitzen und damit von der Gegenwart  \n    und den in ihr sichtbaren Verweisungen abhängen.  \n    Vgl. Natanson, S. 772: \"The content and meaning of the past event  \n    are, for Mead, structured and continually restructured in  \n    terms of a present that is itself within a horizon of temporal  \n    movement.\"\n\t\t\t\tBedenklich ist demgegenüber die bei Mead vom Vorstehenden wohl  \n    nicht reinlich geschiedene These: dass das Seiende nur einen  \n    Augenblick Existenz habe, aber vor und nach der Gegenwart  \n    nicht eigentlich existiere. 1 Denn bei dieser These denkt man  \n    mit dem objektiven Zeitbegriff (Zeit als eine Folge gleichberechtigter  \n    Jetztpunkte) und auf diesen Zeitbegriff lässt sich der Gedanke  \n    Gegenwart als Realitätskriterium nicht übertragen, weil in ihm  \n    alle Zeitpunkte unabhängig vom jeweiligen Erleben (= objektiv) \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b3g11",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_58_019_V_N_NB_57-4e7b3g11"
+      },
+      "file": {
+        "filename": "ZK_1_04_58_019_V_N_NB_57-4e7b3g11.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "58",
+        "id": "ZK_1_04_58_019_V_N_NB_57-4e7b3g11"
+      },
+      "shortTitle": "57,4e7b3g11",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05811",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b3g21a1_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b3g21a1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b3g21a1\n\t\t\t\t\ta Das Wort specious present wird auch  \n    in \"objektiver\" Bedeutung gebraucht.\n\t\t\t\tZ.B. Whitehead, S. 107: \"The total temporal duration of  \n    such an event bearing an enduring pattern,  \n    constitutes its specious present.\"\n\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\tLiteratur\n\t\t\t\t\t\n\t\t\t\t\tH.A.C. Dobbs, The relation between Time of  \n    Psychology and the Time of Physics (Part I),  \n    Brit. J. Phil. Sci. 2 (1951). S. 122-37\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b3g21a1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_59_011_V_N_NB_57-4e7b3g21a1"
+      },
+      "file": {
+        "filename": "ZK_1_04_59_011_V_N_NB_57-4e7b3g21a1.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "59",
+        "id": "ZK_1_04_59_011_V_N_NB_57-4e7b3g21a1"
+      },
+      "shortTitle": "57,4e7b3g21a1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05831",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b3g21f_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b3g21f",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b3g21f Das ontologische Verständnis der Zeit im Lichte der  \n    Problemstellung von Sein und Nichtsein bedarf noch weiterer  \n    grundsätzlicher Überlegungen.\n\t\t\t\tDas Problem von Sein und Nichtsein wird nicht selbst temporal  \n    expliziert, vielmehr als selbstverständlicher Ausgangspunkt  \n    für die Entfaltung des Zeitproblems vorausgesetzt. Dadurch  \n    fällt zwischen Sein und Zeit die Vorrangsentscheidung  \n    zu Gunsten des Sein, eine Entscheidung, die allerdings die  \n    weiteren Explikationen mit dem unabweisbaren  \n    Problem des Nichtseins belastet.\n\t\t\t\tDas Zeitproblem ist in der Ontologie demzufolge dem  \n    Problem von Sein und Nichtsein nicht ebenbürtig. Daher  \n    wird es nur vom In-der-Zeit-Seienden bzw. vom Problem  \n    der Bewegung her angegangen. 1\n\t\t\t\tBei Fink finden sich zahlreiche kritische Hinweise darauf,  \n    dass dieser Ansatz des Zeitproblems nicht ursprünglich \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b3g21f",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_59_031_V_N_NB_57-4e7b3g21f"
+      },
+      "file": {
+        "filename": "ZK_1_04_59_031_V_N_NB_57-4e7b3g21f.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "59",
+        "id": "ZK_1_04_59_031_V_N_NB_57-4e7b3g21f"
+      },
+      "shortTitle": "57,4e7b3g21f",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "06041",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b3g54d_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b3g54d",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b3g54d\n\t\t\t\t\t3 Zur Interpretation der Zeit als Bewegung vgl.  \n    Fink 1958, S. 137: \"Das zeitliche Schema der Substanz ist das  \n    Beharrliche im Wechsel. Das Ding verharrt im Wechsel seiner  \n    Zustände und Eigenschaften, im Wechsel seiner örtlichen Lagen  \n    und bleibt, indem es ständig durch die Zeit hindurchgeht,  \n    hindurch dauert, 'älter' wird. Schwierig und verwickelt wird die  \n    Problematik aber dann, wenn wir nicht nur die Bewegung  \n    temporal interpretieren d.h. als verschiedene, aber miteinander  \n    verkoppelte Weisen des InderZeitseins von Seiendem auslegen,  \n    sondern nun weiterhin dieses InderZeitsein als Bewegtheit im  \n    Zeitfluss deuten, also von der Zeit, von ihrem Lauf, ihrem  \n    Vorgang und Verfliessen wie von einer Bewegung sprechen.  \n    Wenn die Bewegung in den Blick des Denkens kommt, blitzt  \n    die Möglichkeit auf, über das fixe und fixierte Seiende  \n    hinauszudenken in den umgreifenden Seinszusammenhang.  \n    Aber diese Möglichkeit wird gleich wieder verschüttet, wenn das,  \n    wovonher die ontische Bewegtheit aufgehellt wird: \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b3g54d",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_61_041_V_N_NB_57-4e7b3g54d"
+      },
+      "file": {
+        "filename": "ZK_1_04_61_041_V_N_NB_57-4e7b3g54d.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "61",
+        "id": "ZK_1_04_61_041_V_N_NB_57-4e7b3g54d"
+      },
+      "shortTitle": "57,4e7b3g54d",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "57",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "06079",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_57-4e7b3g60a1_V",
+      "pubDate": "2022-03-14",
+      "auszug": "04",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "57-4e7b3g60a1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t57,4e7b3g60a1 Voraussetzung dieser Lehre, dass die Selbstidentifikation die Konstitution von Zeit erst ermögliche,  \n    ist, dass zumindest die Identifikationsbasis der  \n    Selbstidentifikation, die Faktizität des aktuellen  \n    Erlebens, zeitfrei gedacht werden kann.\n\t\t\t\tVgl. auch 62,8d25; 57,3r13.\n\t\t\t\tDas wird auch dadurch nahegelegt, dass die Faktizität  \n    des aktuellen Erlebens temporal sehr verschieden  \n    interpretiert werden kann, nämlich sowohl als  \n    Dauer, der gegenüber die Zeiten kommen und vergehen,  \n    als auch als Moment auf einer festen Zeitskala, das  \n    kontinuierlich durch neue Momente abgelöst  \n    wird. Auch deshalb muss die Faktizität des aktuellen Erlebens vor der Zeitkonzeption, zumindest  \n    vor einer ausgearbeiteten Zeitkonzeption angesetzt  \n    werden.\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 57,4e7b3g60a1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_04_61_079_V_N_NB_57-4e7b3g60a1"
+      },
+      "file": {
+        "filename": "ZK_1_04_61_079_V_N_NB_57-4e7b3g60a1.xml",
+        "dir-auszug": "04",
+        "dir-zettelkasten": "1",
+        "dir-batch": "61",
+        "id": "ZK_1_04_61_079_V_N_NB_57-4e7b3g60a1"
+      },
+      "shortTitle": "57,4e7b3g60a1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "60",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02393",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_60-4c7c_V",
+      "pubDate": "2022-06-25",
+      "auszug": "05",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "60-4c7c",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t60,4c7c\n\t\t\t\t\tis a time coordinate in the relation of normative  \n    and non-normative elements. The concept end always implies  \n    a future reference, to an anticipated state of affairs, but  \n    which will not necessarily exist without intervention by the  \n    actor. The end must in the mind of the actor be contemporaneous with the situation and precede the 'employment of  \n    means'. And the latter must, in turn, precede the outcome. It is only in temporal terms that the relations of  \n    these elements to each other can be stated.\"\n\t\t\t\tVgl. auch Parsons - Shils, S. 113: \"… when drives and their modes of  \n    gratification become organized into and with symbolic  \n    systems on the cultural level, the system of orientation  \n    necessarily acquires a temporal dimension. The  \n    orientation of action is not directed merely to the  \n    situation at the moment but also to future states of  \n    the system and to the potentialities for future \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 60,4c7c",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_05_24_093_V_N_NB_60-4c7c"
+      },
+      "file": {
+        "filename": "ZK_1_05_24_093_V_N_NB_60-4c7c.xml",
+        "dir-auszug": "05",
+        "dir-zettelkasten": "1",
+        "dir-batch": "24",
+        "id": "ZK_1_05_24_093_V_N_NB_60-4c7c"
+      },
+      "shortTitle": "60,4c7c",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "60",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02395",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_60-4c7c1_V",
+      "pubDate": "2022-06-25",
+      "auszug": "05",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "60-4c7c1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t60,4c7c1\n\t\t\t\t\toccurrence or change of the objects in the situation\"  \n    usw.\n\t\t\t\tParsons, SS., S. 91: \"All action is, of course, in one of its major  \n    aspects, temporal sequence. For interaction the crucial  \n    implication is that the impact of ego's action on alter  \n    is always specifically located in that sequence. 'Timing'  \n    of actions is always possible within limits, but when an  \n    act has been performed its consequences flow into the  \n    temporal sequence, as part of the 'experience' of alter  \n    as well as of ego. Ego is, therefore, always related to alter  \n    in time in the sense that they co-exist in the temporal  \n    continuum, and the relevant state of either for interaction  \n    orientation is the state 'at the time'.  \n    But action is not only 'located' in time, it 'ranges'  \n    through time. The consequences of past actions are  \n    situationally given and [S. 92] thus always of ascriptive \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 60,4c7c1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_05_24_095_V_N_NB_60-4c7c1"
+      },
+      "file": {
+        "filename": "ZK_1_05_24_095_V_N_NB_60-4c7c1.xml",
+        "dir-auszug": "05",
+        "dir-zettelkasten": "1",
+        "dir-batch": "24",
+        "id": "ZK_1_05_24_095_V_N_NB_60-4c7c1"
+      },
+      "shortTitle": "60,4c7c1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "60",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "03597",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_60-4l36_V",
+      "pubDate": "2022-06-25",
+      "auszug": "05",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "60-4l36",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t60,4l36\n\t\t\t\t\there as a synonym for nonhuman) it is now taken  \n    for granted that all 'effects' are also 'causes', or, stated  \n    more accurately, that nothing happens which is final  \n    in the sense that it is not part of an ongoing stream of  \n    events. If this principle, with the accompanying discrediting  \n    of belief in objects that are ends but not means, is  \n    employed in dealing with distinctive human phenomena, it necessarily follows that the distinction  \n    between ends and means is temporal and relational.  \n    Every condition that has to be brought into existence in  \n    order to serve as  means is, in that connection, an  \n    object of desire and an end-in-view, while the end actually  \n    reached is a means to future ends as well as a test  \n    of valuations previously made. …\"\n\t\t\t\tVgl. auch 60,4m13.\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 60,4l36",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_05_36_097_V_N_NB_60-4l36"
+      },
+      "file": {
+        "filename": "ZK_1_05_36_097_V_N_NB_60-4l36.xml",
+        "dir-auszug": "05",
+        "dir-zettelkasten": "1",
+        "dir-batch": "36",
+        "id": "ZK_1_05_36_097_V_N_NB_60-4l36"
+      },
+      "shortTitle": "60,4l36",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "60",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "03711",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_60-4o1a_V",
+      "pubDate": "2022-06-25",
+      "auszug": "05",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "60-4o1a",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t60,4o1a Vgl. ferner Theory of Valuation, p. 53: \"Ends-in-view, as  \n    distinct from ends as accomplished results, themselves  \n    function as directive means; or, in ordinary language, as  \n    plans.\"\n\t\t\t\tZu dieser Instrumentalisierung der Zwecke als procedural  \n    means vgl. ferner Visalberghi, S. 738ff.\n\t\t\t\tDewey, Valuation, S. 48: \"The attained end or consequence  \n    is always an organization of activities, where organization  \n    is a co-ordination of all activities which enter as factors.  \n    The end-in-view is that particular activity which operates as a  \n    co-ordinating factor of all other [S. 49] subactivities involved. Recognition of the end as a co-ordination or unified organization of  \n    activities, and of the end-in-view as the special activity  \n    which is the means of effecting this co-ordination, does away  \n    with any appearance of paradox that seems to be  \n    attached to the idea of a temporal continuum of \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 60,4o1a",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_05_38_011_V_N_NB_60-4o1a"
+      },
+      "file": {
+        "filename": "ZK_1_05_38_011_V_N_NB_60-4o1a.xml",
+        "dir-auszug": "05",
+        "dir-zettelkasten": "1",
+        "dir-batch": "38",
+        "id": "ZK_1_05_38_011_V_N_NB_60-4o1a"
+      },
+      "shortTitle": "60,4o1a",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "60",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "03713",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_60-4o1b_V",
+      "pubDate": "2022-06-25",
+      "auszug": "05",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "60-4o1b",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t60,4o1b\n\t\t\t\t\tactivities in which each successive stage is equally end  \n    and means. The form of an attained end or consequence  \n    is always the same: that of adequate co-ordination. The  \n    content or involved matter of each successive result differs  \n    from that of its predecessors; for, while it is a reinstatement of a unified ongoing action, after a period of interruption through conflict and need, it is also an enactment of a new state of affairs. It has the qualities and  \n    properties appropriate to its being the consummatory  \n    resolution of a previous state of activity in which there  \n    was a peculiar need, desire, and end-in-view. In the  \n    continuous temporal process of organizing activities  \n    into a co-ordinated and co-ordinating unity, a  \n    constituent activity is both an end and a means: an  \n    end, in so far as it is temporally and relatively a  \n    close; a means, in so far as it provides a \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 60,4o1b",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_05_38_013_V_N_NB_60-4o1b"
+      },
+      "file": {
+        "filename": "ZK_1_05_38_013_V_N_NB_60-4o1b.xml",
+        "dir-auszug": "05",
+        "dir-zettelkasten": "1",
+        "dir-batch": "38",
+        "id": "ZK_1_05_38_013_V_N_NB_60-4o1b"
+      },
+      "shortTitle": "60,4o1b",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "76",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05615",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_76-5f3c_V",
+      "pubDate": "2023-05-12",
+      "auszug": "06",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "76-5f3c",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t76,5f3c Dass Kausalität keinen Zeitsinn habe, wird vielfach als eine ausgemachte Wahrheit dargestellt!\n\t\t\t\tZ.B. Albert, S. 254: \"Die auf alte metaphysische Vorstellungen  \n    zurückgehende Anschauung, dass zwischen 'Ursache' und  \n    'Wirkung' eine zeitliche Sukzession in bestimmter  \n    Richtung bestehen müsse, ist heute ebenso aufgegeben  \n    wie andere die Kausalrelation betreffende Vorstellungen (Notwendigkeit usw.).\"\n\t\t\t\tBurks, S. 369: \"In fact, we do not intend 'c' to connote  \n    temporal sequence at all; i.e., it may be used to  \n    express causal relations of a non-temporal sort (e.g.,  \n    Ohm's Law, the Exclusion Principle).\"  \n    Fortsetzung des Zitats in\n\t\t\t\t\t76,5f17\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 76,5f3c",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_06_57_015_V_N_NB_76-5f3c"
+      },
+      "file": {
+        "filename": "ZK_1_06_57_015_V_N_NB_76-5f3c.xml",
+        "dir-auszug": "06",
+        "dir-zettelkasten": "1",
+        "dir-batch": "57",
+        "id": "ZK_1_06_57_015_V_N_NB_76-5f3c"
+      },
+      "shortTitle": "76,5f3c",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "76",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05635",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_76-5f6_V",
+      "pubDate": "2023-05-12",
+      "auszug": "06",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "76-5f6",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t76,5f6\n\t\t\t\t\tand the attempts of some writers, like H.  \n    Reichenbach, to introduce an asymmetry into the  \n    scientific expression of causal relations seem to  \n    me to have failed.\"  \n    Dazu auch 76,5a4.\n\t\t\t\tDie Ausmerzung der Zeitdifferenz aus der Kausalbeziehung  \n    hängt zusammen mit der Tendenz nach strenger  \n    Begründung des Zusammenhanges von Ursache und  \n    Wirkung. Jede Zeitdifferenz steht der Gewissheit der  \n    Wirkung entgegen. Im Grunde taucht hier also  \n    der Widerspruch zwischen Lebensweltlichkeit und  \n    rationaler Begründung auf.\n\t\t\t\tÄhnlich Mackay, S. 132: \"… an actual sequence of  \n    events involves a temporal difference between the cause  \n    and the effect. If we are to speak of antecedent events \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 76,5f6",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_06_57_035_V_N_NB_76-5f6"
+      },
+      "file": {
+        "filename": "ZK_1_06_57_035_V_N_NB_76-5f6.xml",
+        "dir-auszug": "06",
+        "dir-zettelkasten": "1",
+        "dir-batch": "57",
+        "id": "ZK_1_06_57_035_V_N_NB_76-5f6"
+      },
+      "shortTitle": "76,5f6",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "76",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05637",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_76-5f7_V",
+      "pubDate": "2023-05-12",
+      "auszug": "06",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "76-5f7",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t76,5f7\n\t\t\t\t\tat all, we must assume an interval of time,  \n    however small, during which the cause operates in  \n    the absence of the effect. Otherwise, the terms, cause  \n    and effect, would be interchangeable. On the other  \n    hand, if a cause is to be regarded as a sufficient  \n    reason for its effect, it is difficult to conceive of its  \n    being separated from the latter by any spatial or  \n    temporal interval. Assume a condition a to be  \n    in fact a sufficient reason for an event b and  \n    assume that a has actually occured. Then there  \n    can be no interval between the two such that, a  \n    being present, b is absent. If there were such an  \n    interval, it would represent a time during  \n    which a, whilt perhaps a necessary condition, \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 76,5f7",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_06_57_037_V_N_NB_76-5f7"
+      },
+      "file": {
+        "filename": "ZK_1_06_57_037_V_N_NB_76-5f7.xml",
+        "dir-auszug": "06",
+        "dir-zettelkasten": "1",
+        "dir-batch": "57",
+        "id": "ZK_1_06_57_037_V_N_NB_76-5f7"
+      },
+      "shortTitle": "76,5f7",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "76",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05735",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_76-5g7_V",
+      "pubDate": "2023-05-12",
+      "auszug": "06",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "76-5g7",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t76,5g7 Die Wiederholbarkeit der Folge ist derjenige Gesichtspunkt, durch den sich Ursachen von anderen vorhergehenden Ereignissen unterscheiden lassen.\n\t\t\t\tSo z.B. Schlick, S. 99ff., 101: \"… that the difference between  \n    a mere temporal sequence and a causal sequence  \n    is the regularity, the uniformity of the latter. If C is regularly followed by  \n    E, then C is the cause of E; if E only 'happens'  \n    to follow C now and then, the sequence is called  \n    a mere chance.\" …\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 76,5g7",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_06_58_035_V_N_NB_76-5g7"
+      },
+      "file": {
+        "filename": "ZK_1_06_58_035_V_N_NB_76-5g7.xml",
+        "dir-auszug": "06",
+        "dir-zettelkasten": "1",
+        "dir-batch": "58",
+        "id": "ZK_1_06_58_035_V_N_NB_76-5g7"
+      },
+      "shortTitle": "76,5g7",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "76",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "05895",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_76-11e4_V",
+      "pubDate": "2023-05-12",
+      "auszug": "06",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "76-11e4",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t76,11e4 Ähnlich auch Adams. Vgl. zusammenfassend S. 230:  \n    \"The validity of the category of causality in understanding  \n    and in interpreting nature's processes depends then  \n    upon one condition. This category is valid only in so  \n    far as the processes of nature possess an organized  \n    structure which is expressed and spread out in the  \n    temporal sequences of events, making of them  \n    something more than mere sequences. The interesting  \n    thing is that the same principle which renders intelligible a sequence of events, i.e., organization by  \n    a dominant, general scheme, is also the source of  \n    causal determination.\" \n\t\t\t\tVgl. auch Albert, zitiert in\n\t\t\t\t\t76,5f3c (speziell für Sozialwissenschaften).\n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 76,11e4",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_06_59_095_V_N_NB_76-11e4"
+      },
+      "file": {
+        "filename": "ZK_1_06_59_095_V_N_NB_76-11e4.xml",
+        "dir-auszug": "06",
+        "dir-zettelkasten": "1",
+        "dir-batch": "59",
+        "id": "ZK_1_06_59_095_V_N_NB_76-11e4"
+      },
+      "shortTitle": "76,11e4",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "83",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "02187",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_83-2a3d2_V",
+      "pubDate": "2024-12-01",
+      "auszug": "07",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "83-2a3d2",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t83,2a3d2\n\t\t\t\t\tto become material means). When the sand  \n    castle is finished, usually the game is finished, not only the  \n    game of building it up, but any activity related to it.  \n    Perhaps the child engages in the new game of throwing it  \n    down. But in this case the game consists in building-up-and-throwing-down a sand castle, and no foreseen  \n    product of the whole activity will help further the same  \n    activity or another one. Acquired skills are not foreseen,  \n    or anticipated, consequences of the game as a game. The end-goal of a game proves to be, when attained, the end-term of the  \n    activities in a temporal sense. But the end of work, when  \n    attained, proves to be a means for further activities.\"\n\t\t\t\tDer Spielzweck unterscheidet sich vom Leistungszweck also dadurch,  \n    dass er keine brauchbare Wirkung bezeichnet. Das heisst aber,  \n    dass er überhaupt nicht wesentlich als Wirkung gedacht ist  \n    (zu werden braucht), denn Wirkungen sind als solche immer \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 83,2a3d2",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_07_22_087_V_N_NB_83-2a3d2"
+      },
+      "file": {
+        "filename": "ZK_1_07_22_087_V_N_NB_83-2a3d2.xml",
+        "dir-auszug": "07",
+        "dir-zettelkasten": "1",
+        "dir-batch": "22",
+        "id": "ZK_1_07_22_087_V_N_NB_83-2a3d2"
+      },
+      "shortTitle": "83,2a3d2",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "83",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "1",
+        "scan-in-drawer": "03597",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_1_NB_83-2c3-13d32_V",
+      "pubDate": "2024-12-01",
+      "auszug": "07",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "83-2c3-13d32",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t83,2c3,13d32\n\t\t\t\t\tMead zeigen:  \n    \"Mind\" und \"Self\" werden als \"social products\" gesehen (MSS, S. 1).  \n    \"What I want particularly to emphasize is the temporal and  \n    logical [!] pre-existence of the social process to the self-conscious  \n    individual that arises in it.\" (MSS, S. 186)\n\t\t\t\tMead sieht demgemäss im rein naturhaften Beisammensein der  \n    Menschen und in gewissen Annahmen über deren nervliche  \n    Ausrüstung alle logischen Bedingungen für eine Genesis  \n    des Geistigen gegeben. Damit verbindet sich eine Polemik  \n    gegen die Lehre von der substantiellen Natur des Geistes und  \n    seiner (göttlichen) Einstufung (MSS, S. 223f.) \"According to this  \n    latter view, …, the social process presupposes, and in a  \n    sense is a product of, mind; in direct contrast is our  \n    opposite view that mind presupposes, and is a product  \n    of, the social process. The advantage of our  \n    view is that it enables us to give a detailed account \n\t\t\t",
+      "zk_number": "1",
+      "subtitle": "",
+      "title": "ZK I Zettel 83,2c3,13d32",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_1_07_36_097_V_N_NB_83-2c3-13d32"
+      },
+      "file": {
+        "filename": "ZK_1_07_36_097_V_N_NB_83-2c3-13d32.xml",
+        "dir-auszug": "07",
+        "dir-zettelkasten": "1",
+        "dir-batch": "36",
+        "id": "ZK_1_07_36_097_V_N_NB_83-2c3-13d32"
+      },
+      "shortTitle": "83,2c3,13d32",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "00693",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3a1e2_V",
+      "pubDate": "2025-07-08",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "21-3a1e2",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3a1e2\n\t\t\t\t\tsome kind of 'hierarchy' – the hierarchy  \n    might be based on relations of causal dependence,  \n    temporal precedence, relations of inclusiveness or  \n    specificity, importance in some scale of values, and  \n    so on – and the conditions under which S is self-maintaining with respect to one member of the hierarchy may  \n    or may not be compatible with the self-maintenance  \n    of S with respect to another member of the hierarchy.\"\n\t\t\t\tGegen die Möglichkeit einer allgemeinen Rangordnung der Funktionen  \n    kritisch Nadel 1951, S. 377ff.; vgl. 21/3a1f1b-c.\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3a1e2",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_01_07_093_V_N_NB_21-3a1e2"
+      },
+      "file": {
+        "filename": "ZK_2_01_07_093_V_N_NB_21-3a1e2.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "2",
+        "dir-batch": "07",
+        "id": "ZK_2_01_07_093_V_N_NB_21-3a1e2"
+      },
+      "shortTitle": "21/3a1e2",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "04095",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d5b11a_V",
+      "pubDate": "2025-07-08",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d5b11a",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d5b11a Grundsätzlich sind zwei Arten der Differenzierung  \n    eines Systems zu unterscheiden: zeitliche und strukturelle  \n    Differenzierung. Vgl. auch 21/3d5cc-d.\n\t\t\t\tDazu Parsons, WP, S. 167: \"From these fundamental premises of a  \n    four-dimensional scheme and a conception of a boundary-maintaining system of interdependent units, we derive  \n    next the conclusion that systems of action must be  \n    treated as differentiated systems. It then becomes clear that  \n    this differentiation will work out in two ways. Since we  \n    are dealing with processes which occur in temporal order,  \n    therefore we must treat systems and the processes of their  \n    units as changing over time. The major uniformities  \n    of process occurring in a given time period as over  \n    against those uniformities which precede or follow  \n    it in time, we shall call the phases of action pattern  \n    […]. The other is the differentiation of patterns which are\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d5b11a",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_01_41_095_V_N_NB_21-3d5b11a"
+      },
+      "file": {
+        "filename": "ZK_2_01_41_095_V_N_NB_21-3d5b11a.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "2",
+        "dir-batch": "41",
+        "id": "ZK_2_01_41_095_V_N_NB_21-3d5b11a"
+      },
+      "shortTitle": "21/3d5b11a",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "04101",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d5b11a3_V",
+      "pubDate": "2025-07-08",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d5b11a3",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d5b11a3\n\t\t\t\t\tproduction in their relations to other  \n    units.\"\n\t\t\t\tS. 641: \"The differentiation of the system may follow both  \n    temporal and, in the action sense, spatial patterns.  \n    The first we speak of as the differentiation of phases of  \n    system process, the second as differentiation of the  \n    structure of the system. The two are different aspects of  \n    the same basic phenomena and are  \n    capable of being analyzed in terms of the same  \n    frame of reference …. There is, however, a sense in  \n    which phase differentiation is a more 'elementary'  \n    phenomenon than structural differentiation.\"  \n    usw. (Parsons 1959c, S. 641ff.)\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d5b11a3",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_01_42_001_V_N_NB_21-3d5b11a3"
+      },
+      "file": {
+        "filename": "ZK_2_01_42_001_V_N_NB_21-3d5b11a3.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "2",
+        "dir-batch": "42",
+        "id": "ZK_2_01_42_001_V_N_NB_21-3d5b11a3"
+      },
+      "shortTitle": "21/3d5b11a3",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "04317",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d5b11na1_V",
+      "pubDate": "2025-07-08",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d5b11na1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d5b11na1 Sehr explizit auf dieser Linie Parsons  \n    1971, S. 100f.:  \n    \" The concept of differentiaton is a basic  \n    unifier of the evolutionary and the comparative  \n    perspectives. A process of differentiation proceeds in a  \n    temporal sequence of 'from-to'.\"\n\t\t\t\tUnd daher: \"differentiation is a directional process,  \n    it has a starting point, namely an 'un' or 'less'  \n    differentiated state of a system and, at a later  \n    time, a differentiated or a more differentiated  \n    state.\" (S. 100)\n\t\t\t\tWichtig vor allem, dass aus dieser Art der Genese die  \n    notwendige Systematizität des Produktes folgt.  \n    S. 100: \"since these differences are conceived to have\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d5b11na1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_01_44_017_V_N_NB_21-3d5b11na1"
+      },
+      "file": {
+        "filename": "ZK_2_01_44_017_V_N_NB_21-3d5b11na1.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "2",
+        "dir-batch": "44",
+        "id": "ZK_2_01_44_017_V_N_NB_21-3d5b11na1"
+      },
+      "shortTitle": "21/3d5b11na1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "05327",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d5cc1_V",
+      "pubDate": "2025-07-08",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d5cc1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d5cc1\n\t\t\t\t\t1 So auch Parsons 1961a, S. 324:  \n    \"the temporal process of implementation of 'need' or  \n    'pattern' (whatever term is used), that is, the transition  \n    of state in time from 'potentially' [sic] to 'acutality' (or the  \n    frustration of such a transition). Here the duality concerns  \n    on the one hand the elements in which the continuity of  \n    properties entailing potentiality is conceptualized, on the  \n    other hand the responsiveness of the actor to the  \n    immediacy of situational exigencies, looked at both  \n    as dangers and as opportunities.\"\n\t\t\t\tDas steht vermutlich im Zusammenhang mit alten Gedanken  \n    über die Zweckstruktur des Handelns, in deren Auslegung durch  \n    Parsons das Zeitmoment stets eine grosse Rolle gespielt  \n    hat, siehe z.B. 1934, S. 513ff. und dazu 21/3d5ci.\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d5cc1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_01_54_027_V_N_NB_21-3d5cc1"
+      },
+      "file": {
+        "filename": "ZK_2_01_54_027_V_N_NB_21-3d5cc1.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "2",
+        "dir-batch": "54",
+        "id": "ZK_2_01_54_027_V_N_NB_21-3d5cc1"
+      },
+      "shortTitle": "21/3d5cc1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "05341",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d5ch1_V",
+      "pubDate": "2025-07-08",
+      "auszug": "01",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d5ch1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d5ch1\n\t\t\t\t\tthat it is process occurring in systems.  \n    These restrictions are of two most fundamental orders.  \n    The first derives from the finitude of the temporal  \n    existence of man, and therefore the necessity of  \n    some process of selection or 'decision' about time-allocation, about where to seek direct gratification,  \n    when to impose discipline in the interest of future  \n    states. The second set of restrictions concerns the  \n    implications of the coexistence of many different  \n    organized entities of action which may be treated as  \n    units or systems [S. 624] according to the perspective.  \n    Any given unit of a system, an 'actor,' is subject  \n    to the exigencies of coexisting in at least one  \n    system with other units and, in turn, this system  \n    is subject to the exigencies of coexisting with\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d5ch1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_01_54_041_V_N_NB_21-3d5ch1"
+      },
+      "file": {
+        "filename": "ZK_2_01_54_041_V_N_NB_21-3d5ch1.xml",
+        "dir-auszug": "01",
+        "dir-zettelkasten": "2",
+        "dir-batch": "54",
+        "id": "ZK_2_01_54_041_V_N_NB_21-3d5ch1"
+      },
+      "shortTitle": "21/3d5ch1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "00397",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d18a16Aa_V",
+      "pubDate": null,
+      "auszug": "02",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d18a16Aa",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d18a16Aa\n\t\t\t\t\t1 Verweisungen:\n\t\t\t\tVerhältnis possibilistisch / temporal 7/9z2\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d18a16Aa",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_02_04_097_V_N_NB_21-3d18a16Aa"
+      },
+      "file": {
+        "filename": "ZK_2_02_04_097_V_N_NB_21-3d18a16Aa.xml",
+        "dir-auszug": "02",
+        "dir-zettelkasten": "2",
+        "dir-batch": "04",
+        "id": "ZK_2_02_04_097_V_N_NB_21-3d18a16Aa"
+      },
+      "shortTitle": "21/3d18a16Aa",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "00517",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d18a16-10a_V",
+      "pubDate": null,
+      "auszug": "02",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d18a16-10a",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d18a16,10a\n\t\t\t\t\t1 weitere Literatur evtl.:\n\t\t\t\tJ. Isaac, Le peri hermeneias en occident de Boèce à  \n    S. Thomas, 1953  \n    K. Michalski, Le problème de la volonté à Oxford  \n    et à paris au XIVe siècle, Studia philosophica 2 (1937),  \n    S. 233-365; hauptsächlich über die Willenstheorie als  \n    Ausweg aus dem Problem künftiger Kontingenz und über  \n    Ansätze zu einer mehrwertigen Logik.\n\t\t\t\tThomas von Aquino, Quaestiones Disputate de Veritate  \n    (Turin - London 1898), Q. II, Art. 12 (Utrum Deus  \n    singularia futura contingentia cognoscat)  \n    Nicholas Rescher, Truth and Necessity in Temporal  \n    Perspective, in: Richard M. Gale (Hg.), The Philosophy of Time,  \n    London 1968c, S. 183-220, dort S. 186 zitiert:  \n    Ammonius, Commentarius in Aristotelis De Interpretatione  \n    (Adolf Busse, Hrsg.), Berlin 1897 (fl. 490); 154:35-155:5  \n    Manlius Severinus Boethius, Minora Commentaria  \n    in Librum Aristotelis de Interpretatione, auch ders., Majora \n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d18a16,10a",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_02_06_017_V_N_NB_21-3d18a16-10a"
+      },
+      "file": {
+        "filename": "ZK_2_02_06_017_V_N_NB_21-3d18a16-10a.xml",
+        "dir-auszug": "02",
+        "dir-zettelkasten": "2",
+        "dir-batch": "06",
+        "id": "ZK_2_02_06_017_V_N_NB_21-3d18a16-10a"
+      },
+      "shortTitle": "21/3d18a16,10a",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "00663",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d18a19A1e_V",
+      "pubDate": null,
+      "auszug": "02",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d18a19A1e",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d18a19A1e Näheres Studium verdienen die  \n    Versuche, Modalaussagen durch Zeitaussagen  \n    zu interpretieren oder umgekehrt.\n\t\t\t\tVgl. auch Rescher 1968, S. 196f. mit Hinweis auf:  \n    Nicholas Rescher, Truth and Necessity in Temporal  \n    Persepctive, in: R.M. Gale (ed.), The Philosophy of  \n    Time, New York 1967  \n    ders., Temporal Modalities in Arabic Logic, Dordrecht  \n    1966.\n\t\t\t\tDie Bemühungen scheinen auf die Philosophen-Schule von Megara zurückzugehen und  \n    Aristoteles stark beeinflusst zu haben.  \n    Vgl. auch 21/3d18a16,12-a.\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d18a19A1e",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_02_07_063_V_N_NB_21-3d18a19A1e"
+      },
+      "file": {
+        "filename": "ZK_2_02_07_063_V_N_NB_21-3d18a19A1e.xml",
+        "dir-auszug": "02",
+        "dir-zettelkasten": "2",
+        "dir-batch": "07",
+        "id": "ZK_2_02_07_063_V_N_NB_21-3d18a19A1e"
+      },
+      "shortTitle": "21/3d18a19A1e",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "02275",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d18c21a_V",
+      "pubDate": null,
+      "auszug": "02",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d18c21a",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d18c21a\n\t\t\t\t\tKomplexität / Neuheit\n\t\t\t\tDie Beziehungen müssen überlegt werden.\n\t\t\t\tNeuheit allgemein\n\t\t\t\t\t21/3a1pe10\n\t\t\t\tZu Komplexität / Neuheit Berlyne 1960, S. 43f.\n\t\t\t\tEinerseits kann Neuheit als ein Moment zeitlicher  \n    Komplexität gesehen werden in dem Sinne, dass auf  \n    der Zeitachse die Varietät so zunimmt, dass sich  \n    das nächste nicht mehr aus dem vorigen ergibt, sondern  \n    \"unerwartet auschliesst\".\n\t\t\t\tBerlyne, S. 43 ganz knapp: \"a succession of events that  \n    contains an item with short-term novelty will have  \n    a greater degree of temporal complexity than one  \n    that is purely repetitious.\"\n\t\t\t\tEine zweite Hypothese bezieht sich darauf, dass grössere  \n    Komplexität Neuheit erzeuge: \"Furthermore, a pattern \n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d18c21a",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_02_23_075_V_N_NB_21-3d18c21a"
+      },
+      "file": {
+        "filename": "ZK_2_02_23_075_V_N_NB_21-3d18c21a.xml",
+        "dir-auszug": "02",
+        "dir-zettelkasten": "2",
+        "dir-batch": "23",
+        "id": "ZK_2_02_23_075_V_N_NB_21-3d18c21a"
+      },
+      "shortTitle": "21/3d18c21a",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "04689",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d18d59i31_V",
+      "pubDate": null,
+      "auszug": "02",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d18d59i31",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d18d59i31 Die Unterscheidung einer Unterscheidung  \n    kann nur nach der Unterscheidung gemacht werden,  \n    erfordert also Präkonstitution von Zeit (was  \n    nicht heißt, dass sie temporal beobachtet werden  \n    muss (was eine weitere Unterscheidung erfordern  \n    würde)).\n\t\t\t\tAlle Rationalisierung ist Postrationalisierung.  \n    (Glanville, Objekte, S. 178)\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d18d59i31",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_02_47_089_V_N_NB_21-3d18d59i31"
+      },
+      "file": {
+        "filename": "ZK_2_02_47_089_V_N_NB_21-3d18d59i31.xml",
+        "dir-auszug": "02",
+        "dir-zettelkasten": "2",
+        "dir-batch": "47",
+        "id": "ZK_2_02_47_089_V_N_NB_21-3d18d59i31"
+      },
+      "shortTitle": "21/3d18d59i31",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "21",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "00305",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_21-3d27fA4b23_V",
+      "pubDate": null,
+      "auszug": "03",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "21-3d27fA4b23",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t21/3d27fA4b23 Die faktisch ablaufenden Entscheidungsprozesse haben zeitlich / sachlich / soziale  \n    Grenzen. Die Unterstellungen können diese  \n    Grenzen sprengen. Die Gesamtwirkung ist  \n    auch deshalb nicht durch ein Zusammenstücken  \n    faktisch ablaufender Entscheidungsvorgänge zu  \n    ermitteln. Sie ergibt sich auch aus Faktoren,  \n    die in der Interpretation des Entscheidens dessen  \n    Grenzen sprengen.\n\t\t\t\tVgl. dazu James G. March / Pierre J. Romelaer,  \n    Position and Presence in the Drift of Decisions,  \n    in March / Olsen 1976, S. 251-276  \n    in Form der Kritik einer Theorie, die von folgenden  \n    Grenzen des Entscheidungsprozesses ausgeht:\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t1.) \"Temporal bounding\";\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 21/3d27fA4b23",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_03_04_005_V_N_NB_21-3d27fA4b23"
+      },
+      "file": {
+        "filename": "ZK_2_03_04_005_V_N_NB_21-3d27fA4b23.xml",
+        "dir-auszug": "03",
+        "dir-zettelkasten": "2",
+        "dir-batch": "04",
+        "id": "ZK_2_03_04_005_V_N_NB_21-3d27fA4b23"
+      },
+      "shortTitle": "21/3d27fA4b23",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "536",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "01093",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_536-2c26-1_V",
+      "pubDate": "2024-06-27",
+      "auszug": "11",
+      "transcription": {
+        "readyForPublication": true
+      },
+      "is_front": true,
+      "luhmann_number": "536-2c26-1",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t536/2c26,1\n\t\t\t\t\t1 Literatur:\n\t\t\t\tStuart Albert / William Jones, The Temporal  \n    Transition from Being Together to Being  \n    Alone: The Significance and Structure of  \n    Children's Bedtime Stories, in:  \n    Gorman / Wessman 1977, S. 111-132  \n    (betrifft Problem der Kontinuitätsvergewisserung)\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 536/2c26,1",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_11_11_093_V_N_NB_536-2c26-1"
+      },
+      "file": {
+        "filename": "ZK_2_11_11_093_V_N_NB_536-2c26-1.xml",
+        "dir-auszug": "11",
+        "dir-zettelkasten": "2",
+        "dir-batch": "11",
+        "id": "ZK_2_11_11_093_V_N_NB_536-2c26-1"
+      },
+      "shortTitle": "536/2c26,1",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "7",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "03785",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_7-25a2b9a_V",
+      "pubDate": null,
+      "auszug": "13",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "7-25a2b9a",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t7/25a2b9a  \n\t  \n\t  \n\t  \n\tUS 1/6\n\t\t\t\tBegriff der Relevanz sollte einen Zeitsinn  \n    erhalten – vergleichbar der Bedeutung von  \n    Grenzen in sachlicher Hinsicht: selektive  \n    Kombination.\n\t\t\t\tDies kann in Zusammenhang gebracht werden mit  \n    der Definition von Zeit als Interpretation von Realität  \n    unter dem Gesichtspunkt einer Differenz von  \n    Zukunft und Vergangenheit – US 6/2.\n\t\t\t\tDie Konstitution von Relevanz erfordert \"temporale  \n    Integration\" – ist temporale Integration.  \n    Dieser Begriff bei L.W. Hearnshaw, Temporal  \n    Integration and Behavior, Bulletion of the British \n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 7/25a2b9a",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_13_38_085_V_N_NB_7-25a2b9a"
+      },
+      "file": {
+        "filename": "ZK_2_13_38_085_V_N_NB_7-25a2b9a.xml",
+        "dir-auszug": "13",
+        "dir-zettelkasten": "2",
+        "dir-batch": "38",
+        "id": "ZK_2_13_38_085_V_N_NB_7-25a2b9a"
+      },
+      "shortTitle": "7/25a2b9a",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "7",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "00613",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_7-25d13d_V",
+      "pubDate": null,
+      "auszug": "14",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "7-25d13d",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t7/25d13d Für Zwecke des historischen Vergleichs sollte  \n    man statt von Wahrheiten vielleicht besser von  \n    Wahrheitsprätentionen sprechen.\n\t\t\t\tWahrheit ist, temporal gesehen, die Wahrheit  \n    der Gegenwart mit ihren Zeithorizonten.  \n    Zukunft und Vergangenheit, also unter Einschluss  \n    künftiger und vergangener Wahrheiten,  \n    wie sie von der Gegenwart aus gesehen werden.  \n    Aber damit ist über vergangene und künftige  \n    Gegenwarten und deren Wahrheitsmöglichkeiten  \n    noch nicht entschieden.\n\t\t\t\tDas Problem ist mithin über doppelte temporale  \n    Modalisierung aufzulösen.\n\t\t\t\tFür eine dazu wieder objektivierende, davon \n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 7/25d13d",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_14_07_013_V_N_NB_7-25d13d"
+      },
+      "file": {
+        "filename": "ZK_2_14_07_013_V_N_NB_7-25d13d.xml",
+        "dir-auszug": "14",
+        "dir-zettelkasten": "2",
+        "dir-batch": "07",
+        "id": "ZK_2_14_07_013_V_N_NB_7-25d13d"
+      },
+      "shortTitle": "7/25d13d",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "7",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "03841",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Normaler Bestand"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_NB_7-25g57r3_V",
+      "pubDate": null,
+      "auszug": "14",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "7-25g57r3",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t7/25g57r3 Frage der Verteilung auf die drei  \n    Formen der selektiven Bewertung:\n\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t1.) Lob / Tadel – Temporal-individualisierung;\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t2.) Zensuren – sozial-vergleichend (weil nur  \n    so die Gleichheit der Unterrichtsbedingungen  \n    aufnehmend);\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t3.) Versetzung etc. – sachlich-objektiv, evtl.  \n    unterstützt durch Tests.\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II Zettel 7/25g57r3",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_14_39_041_V_N_NB_7-25g57r3"
+      },
+      "file": {
+        "filename": "ZK_2_14_39_041_V_N_NB_7-25g57r3.xml",
+        "dir-auszug": "14",
+        "dir-zettelkasten": "2",
+        "dir-batch": "39",
+        "id": "ZK_2_14_39_041_V_N_NB_7-25g57r3"
+      },
+      "shortTitle": "7/25g57r3",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "",
+        "zettel_type": "Bibliographiezettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "02177",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Bibliographie 2 des ZK II"
+      },
+      "flags": {
+        "hasBranchVisualization": true,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_BG2b_01495_V",
+      "pubDate": null,
+      "auszug": "16",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\tmichon_1970_temporal-information\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II (Abt. Bibliographie 2): Zettel 01495",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_16_22_077_V_B_BG2b_01495"
+      },
+      "file": {
+        "filename": "ZK_2_16_22_077_V_B_BG2b_01495.xml",
+        "dir-auszug": "16",
+        "dir-zettelkasten": "2",
+        "dir-batch": "22",
+        "id": "ZK_2_16_22_077_V_B_BG2b_01495"
+      },
+      "shortTitle": "01495",
+      "isDummy": false
+    },
+    {
+      "meta": {
+        "ordnungsnummer": "",
+        "zettel_type": "Notizzettel",
+        "logical_zettelkasten": "2",
+        "scan-in-drawer": "03315",
+        "page_type": "Zettelvorderseite",
+        "abteilung": "Publikationsentwürfe"
+      },
+      "flags": {
+        "hasBranchVisualization": false,
+        "hasCorrectedImage": false
+      },
+      "ekin": "ZK_2_PE_295_V",
+      "pubDate": null,
+      "auszug": "17",
+      "transcription": {
+        "readyForPublication": false
+      },
+      "is_front": true,
+      "luhmann_number": "",
+      "transcriptionPreview": "\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t300\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t1.) Binary Codes in Social Systems\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t2.) Public Opinion\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t3.) Functional Differentiation and its  \n    Consequences\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t4.) Conflicts\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t5.) expressive and instrumental uses  \n    of power\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t5.) The future cannot begin: Temporal  \n    structure of our society\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t",
+      "zk_number": "2",
+      "subtitle": "",
+      "title": "ZK II (Abt. Publikationsentwürfe): Zettel 300",
+      "availability": "free",
+      "image": {
+        "change": "rotate_0",
+        "id": "ZK_2_17_34_015_V_N_PE_295"
+      },
+      "file": {
+        "filename": "ZK_2_17_34_015_V_N_PE_295.xml",
+        "dir-auszug": "17",
+        "dir-zettelkasten": "2",
+        "dir-batch": "34",
+        "id": "ZK_2_17_34_015_V_N_PE_295"
+      },
+      "shortTitle": "300",
+      "isDummy": false
+    }
+  ]
+}
